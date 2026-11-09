@@ -12,3 +12,9 @@
     text-decoration: none;
     
 }
+
+.logo img{
+    height: 100px;
+    padding: 0, 0, auto;
+    margin: 0, 0,0  ;
+}

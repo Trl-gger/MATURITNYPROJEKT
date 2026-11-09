@@ -1,25 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="normalize.css">
-    <link rel="stylesheet" href="style.css">
+    <title>Fenrir</title>
+    <link rel="stylesheet" href="/assets/normalize.css">
+    <link rel="stylesheet" href="/assets/style.css">
      <script src="https://cdn.jsdelivr.net/npm/brython@3/brython.min.js"></script>
      <script src="https://cdn.jsdelivr.net/npm/brython@3/brython_stdlib.js"></script>
 </head>
 
 <body onload="brython()">
 
-<body>
+    
+  <header>
+    <div class="logo">
+        <img src="/assets/img/logo-placeholder-png-2.png" alt="logo">
 
+
+    <main>
+    </div>
     <nav class="navigacia">
-        <a href="#">Domov</a>
-        <a href="#">Lekcie</a>
-        <a href="#">Otestuj sa</a>
-        <a href="#">Obľúbené</a>
+    <a href="#">Domov</a>
+    <a href="#">Lekcie</a>
+    <a href="#">Otestuj sa</a>
+    <a href="#">Obľúbené</a>
     </nav>
+  </header>
+
 
 
 <h1>FENRIR</h1>
@@ -27,18 +35,36 @@
 
 <div id="lekcia">
     <h1>Pokračuj v lekcii</h1>
-
+    <button>Pokračovať</button>
     <p>Pokrok v lekcii</p>
 </div>
 
-<div id="lekcia">
+<div id="pokrok">
     <h1>Celkový pokrok</h1>
 
     <p>---</p>
 </div>
 
 
+<div id="odporucane_lekcie">
+    <h1>Odporucane lekcie</h1>
+    <h3 id="odporucana_1"></h3>
+    <p id="odporucana_1_popis"></p>
 
+    <h3 id="odporucana_2"></h3>
+    <p id="odporucana_2_popis"></p>
+
+    <h3 id="odporucana_3"></h3>
+    <p id="odporucana_3_popis"></p>
+</div>
+
+<div id="rychly_test">
+    <h1>Rýchly test</h1>
+    <p>Otestuj sa piatimi stručnými otázkami</p>
+    <button>Rýchly test</button>
+</div>
+
+</main>
 
 
 
