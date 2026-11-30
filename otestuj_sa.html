@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fenrir</title>
+    <link rel="stylesheet" href="/assets/normalize.css">
+    <link rel="stylesheet" href="/assets/style.css">
+     <script src="https://cdn.jsdelivr.net/npm/brython@3/brython.min.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/brython@3/brython_stdlib.js"></script>
+     <script type="text/python" src="/app.py"></script>
+</head>
+
+
+<body onload="brython()">
+  <header>
+    <div class="logo">
+        <img src="/assets/img/logo-placeholder-png-2.png" alt="logo">
+    </div>
+    <nav class="navigacia">
+        <a href="/index.html">Domov</a>
+        <a href="/lekcie.html">Lekcie</a>
+        <a href="/otestuj_sa.html">Otestuj sa</a>
+        <a href="/oblubene.html">Obľúbené</a>
+    </nav>
+  </header>
+
+<main>
+    <h1>Ako dobre sa vyznáš v svojom tréningu?</h1>
+        <p>Over si, ako dobre rozumieš technike cvikov, tréningovým princípom a plánovaniu. Otestuj svoje vedomosti a zisti, v čom máš ešte priestor na zlepšenie</p>
+
+<h2>Výber oblasti testovania</h2>
+<p>Vyber si oblasť, z ktorej chceš overiť svoje vedomosti</p>
+
+<div id="vyber-testov" class="viditelne">
+
+    <div class="kategoria-test">
+        <button type="button" class="tlacidlo-kategorie" data-kategoria="zaklady">
+            Základy a technika
+        </button>
+        <p>
+            Prever si znalosti streetliftingu, základných cvikov
+            a ich správneho prevedenia.
+        </p>
+    </div>
+
+    <div class="kategoria-test">
+        <button type="button" class="tlacidlo-kategorie" data-kategoria="principy">
+            Tréningové princípy
+        </button>
+        <p>
+            Otestuj si znalosti progresívneho preťažovania,
+            tréningového objemu a intenzity.
+        </p>
+    </div>
+
+    <div class="kategoria-test">
+        <button type="button" class="tlacidlo-kategorie" data-kategoria="planovanie">
+            Plánovanie tréningu
+        </button>
+        <p>
+            Zisti, ako dobre sa orientuješ v organizácii
+            tréningového týždňa a dlhodobom plánovaní.
+        </p>
+    </div>
+
+
+
+
+    <div class="skryte" id="vysledok-testu">
+        <h1>Test hotový</h1>
+        <h3 id="test-vysledok-vyhodnotenie"></h3> <!--tuto by brython vyhodnotil na kolko percent bol test spraveny-->
+        <a href="index.html">Hlavná stránka</a>
+        <button>Otestovať sa znovu</button>
+    </div>
+
+</div>
+</main>
+
+</body>
+</html>
