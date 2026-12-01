@@ -22,3 +22,7 @@
 .skryte{
     display: none;
 }
+
+.viditelne{
+    display: block;
+}
