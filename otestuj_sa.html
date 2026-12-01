@@ -29,10 +29,10 @@
     <h1>Ako dobre sa vyznáš v svojom tréningu?</h1>
         <p>Over si, ako dobre rozumieš technike cvikov, tréningovým princípom a plánovaniu. Otestuj svoje vedomosti a zisti, v čom máš ešte priestor na zlepšenie</p>
 
-<h2>Výber oblasti testovania</h2>
-<p>Vyber si oblasť, z ktorej chceš overiť svoje vedomosti</p>
-
 <div id="vyber-testov" class="viditelne">
+
+    <h2>Výber oblasti testovania</h2>
+    <p>Vyber si oblasť, z ktorej chceš overiť svoje vedomosti</p>
 
     <div class="kategoria-test">
         <button type="button" class="tlacidlo-kategorie" data-kategoria="zaklady">
@@ -63,6 +63,24 @@
             tréningového týždňa a dlhodobom plánovaní.
         </p>
     </div>
+</div>
+
+
+    <div class="skryte" id="test">
+        <p id="cislo-otazky">Otázka 1-5</p>
+
+            <h2 id="text-otazky">Tu bude text otazky</h2>
+
+                <button id="odpoved1">odpoved</button>
+                
+                <button id="odpoved2">odpoved</button>
+
+                <button id="odpoved3">odpoved</button>
+
+        <p class="skryte" id="vysvetlenie-spravnej-odpovede">vysvetli preco a ktora odpoved bola spravna</p>
+
+        <button class="skryte" id="dalsia-otazka">dalsia otazka</button>
+    </div>
 
 
 
@@ -71,10 +89,8 @@
         <h1>Test hotový</h1>
         <h3 id="test-vysledok-vyhodnotenie"></h3> <!--tuto by brython vyhodnotil na kolko percent bol test spraveny-->
         <a href="index.html">Hlavná stránka</a>
-        <button>Otestovať sa znovu</button>
+        <button id="opakovat-test">Otestovať sa znovu</button>
     </div>
-
-</div>
 </main>
 
 </body>
