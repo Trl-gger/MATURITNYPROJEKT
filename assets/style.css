@@ -11,19 +11,41 @@ h1, h2, h3 {
     font-family: "Barlow Condensed", sans-serif;
     font-weight: 600;
 }
-html button{
-border: none;
-border-radius: 2px;
-background-color: #D95720;
-transition: background-color 0.4s ease, color 0.4s ease;
-cursor: pointer;
+
+main{
+    margin-top: 3vh;
+display:flex;
+flex-direction: column;
+gap: clamp(1.5rem, 3vw, 2.5rem);
+align-items: center;
+width: 90%;
+margin-inline: auto;
+}
+html button {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+
+    background-color: #D95720;
+    color: #E2E0DC;
+
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    text-decoration: none;
+    border-radius: 2px;
+
+    appearance: none;
+    cursor: pointer;
+
+    transition: background-color 0.4s ease, color 0.4s ease;
 }
 
-html button:hover{
-    background-color: #E2E0DC;
-    color: #D95720;
-
-    cursor: pointer;
+html button:hover {
+    background-color: #E2E0DC !important;
+    color: #D95720 !important;
+}
+.roblox{
+    margin-top: 2vh;
 }
 
 header{
@@ -139,7 +161,22 @@ justify-self: start;
     display: block;
 }
 
+.tlacidlo-rychly-test {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #D95720;
+    color: #E2E0DC;
+    text-decoration: none;
+    border-radius: 2px;
+    cursor: pointer;
 
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.tlacidlo-rychly-test:hover {
+    background-color: #E2E0DC;
+    color: #D95720;
+}
 
 @media screen and (max-width: 768px) {
     html {
@@ -170,9 +207,13 @@ box-shadow:0 0 10px #181818ad;
     justify-content: flex-end;
     margin-left: auto;
     margin-right: 3vw;
-    gap: 3.5vw;
+    gap: 6.5vw;
 }
 
+
+.domov{
+    display: none;
+}
 
 
 }
