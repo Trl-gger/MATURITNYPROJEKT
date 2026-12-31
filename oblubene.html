@@ -6,11 +6,11 @@
     <title>Fenrir</title>
     <link rel="stylesheet" href="/assets/normalize.css">
     <link rel="stylesheet" href="/assets/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/tz.svg">
      <script src="https://cdn.jsdelivr.net/npm/brython@3/brython.min.js"></script>
      <script src="https://cdn.jsdelivr.net/npm/brython@3/brython_stdlib.js"></script>
      <script type="text/python" src="/app.py"></script>
 </head>
-
 
 <body onload="brython()">
   <header>
@@ -25,9 +25,13 @@
         <a href="/otestuj_sa.html">Otestuj sa</a>
         <a href="/oblubene.html" id="active"> Obľúbené</a>
     </nav>
+        <div class="nastavenia">
+        <a href="nastavenia.html"> <img src="/assets/settings.svg" alt="Nastavenia"> </a>
+    </a>
   </header>
 <main>
-  <h1>Obľúbené lekcie</h1>
+  <h1>Vráť sa k lekciám, na ktorých ti záleží.</h1>
+  <p>Obľúbené lekcie sú tieto, ktoré si označil ako obľúbené. Vráť sa k nim kedykoľvek chceš.</p>
 <div class="oblubene">
 
     <div id="zoznam-oblubenych" class="zoznam-lekcii">
