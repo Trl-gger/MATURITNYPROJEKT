@@ -4,6 +4,6 @@ Minimálne 10 lekcií v 3 kategóriách, vyhľadávanie, filtrovanie, testy, ukl
 
 Vizuálny štýl: Dark Industrial – tmavý, industriálny dizajn s výraznou oranžovou a tmavou hnedou.
             #0d0c0d
-Oranžová	#ff6d02
+Oranžová	#d85620
 
 

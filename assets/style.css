@@ -42,8 +42,8 @@ html button {
 
 html button:hover {
     background-color: #2727279f;
-    color: #D95720;
-    border-bottom: 1px solid #d95620;
+    color: #d85620;
+    border-bottom: 1px solid #d85620;
 }
 
 header{
@@ -82,13 +82,17 @@ top: 0
 }
 
 .navigacia a#active{
-    color: #d95620;
-    border-bottom: 2px solid #d95620;
+    color: #d85620;
+ text-decoration: 2px underline;
+    text-decoration-color: #d85620;
+    text-underline-offset: 4px;
 }
 
 .navigacia a#active:hover{
     color: #E2E0DC;
-    border-bottom: 2px solid #E2E0DC;
+    text-decoration: 2px underline;
+    text-decoration-color: #E2E0DC;
+    text-underline-offset: 4px;
     transition-duration: 0.4s;
 }
 
@@ -170,8 +174,8 @@ justify-self: start;
 
             .tlacidlo-rychly-test:hover {
                 background-color: #2727279f;
-                color: #d95620;
-                border-bottom: 1px solid #d95620;
+                color: #d85620;
+                border-bottom: 1px solid #d85620;
             }
             
 
@@ -221,19 +225,28 @@ justify-self: start;
 .zoznam-lekcii a{
                display: inline-block;
             padding: 10px 20px;
-            background-color: #d95620;
+            background-color: #d85620;
             color: #E2E0DC;
             text-decoration: none;
             border-radius: 2px;
             cursor: pointer;
 
             transition: background-color 0.4s ease, color 0.4s ease;
+            
 }
+
+.zoznam-lekcii a p{
+                color: #bebebe;
+            }
 
 .zoznam-lekcii a:hover {
                 background-color: #2727279f;
-                color: #d95620;
-                border-bottom: 1px solid #d95620;
+                color: #d85620;
+                border-bottom: 1px solid #d85620;
+            }
+
+.zoznam-lekcii a:hover p {
+                color: #E2E0DC;
             }
 
 
@@ -251,11 +264,11 @@ justify-self: start;
 .logo img{
     width: 30vw;
     height: auto;
-    margin-left: 2vw;
+    margin-left: 4vw;
 }
 
 header{
-height: 5vh;
+height: 5.8vh;
 display: flex;
 align-items: center;
 justify-content: center;
@@ -271,13 +284,36 @@ box-shadow:0 0 10px #181818ad;
     justify-content: flex-end;
     margin-left: auto;
     margin-right: 3vw;
-    gap: 6.5vw;
+    gap: 5vw;
 }
 
+.navigacia a#active{
+    text-unbderline-offset: 0.2em;
+
+}
 
 .domov{
     display: none;
 }
 
+.logo a{
+    position: relative;
+    display: inline-block;
+}
 
+
+
+
+
+.logo #active:after{
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 12%;
+    right: 0;
+    height: 2px;
+    background-color: #d85620;
+
+
+}
 }
