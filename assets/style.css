@@ -26,7 +26,7 @@ html button {
     padding: 10px 20px;
     border: none;
 
-    background-color: #D95720;
+    background-color: #d95620;
     color: #E2E0DC;
 
     font-family: "Inter", sans-serif;
@@ -41,15 +41,13 @@ html button {
 }
 
 html button:hover {
-    background-color: #E2E0DC !important;
-    color: #D95720 !important;
-}
-.roblox{
-    margin-top: 2vh;
+    background-color: #2727279f;
+    color: #D95720;
+    border-bottom: 1px solid #d95620;
 }
 
 header{
-background-color: #181818;
+background-color: #131514;
 box-shadow:0 0 10px #181818ad;
 height: 5vh;
 display: grid;
@@ -83,6 +81,18 @@ top: 0
     transition-duration: 0.4s;
 }
 
+.navigacia a#active{
+    color: #d95620;
+    border-bottom: 2px solid #d95620;
+}
+
+.navigacia a#active:hover{
+    color: #E2E0DC;
+    border-bottom: 2px solid #E2E0DC;
+    transition-duration: 0.4s;
+}
+
+
 body h1, body h2{
     color: #E2E0DC;
 }
@@ -96,45 +106,8 @@ body p {
     color: #A6A7A8;
 }
 
-.odporucane_lekcie{
-    background-color: #0040ff;
-    color: #A6A7A8;
-}
-
-#rychly_test{
-    background-color: #292A2D;
-    border-radius: 10px;
-    width: 90%;
-    justify-self: center;
-    padding: 1vw;
-}
-
-#lekcia{
-    background-color: #292A2D;
-    border-radius: 10px;
-    width: 90%;
-    justify-self: center;
-    padding: 1vw;
-}
-
 #pokrok{
-    background-color: #292A2D;
-    border-radius: 10px;
-    width: 90%;
-    justify-self: center;
-    padding: 1vw;
-}
-
-.oblubene-lekcie{
-  background-color: #292A2D;
-    border-radius: 10px;
-    width: 90%;
-    justify-self: center;
-    padding: 1vw;
-}
-
-.kategoria-test{
-      background-color: #042996;
+    background-color: #131514;
     border-radius: 10px;
     width: 90%;
     justify-self: center;
@@ -153,30 +126,121 @@ justify-self: start;
     margin-left: 2vw;
 }
 
-.skryte{
-    display: none;
+
+
+           /* Domov */
+
+/* Lekcie */
+    #lekcia{
+        background-color: #131514;
+        border-radius: 10px;
+        width: 90%;
+        justify-self: center;
+        padding: 1vw;
+    }
+
+/* Oblubene lekcie */
+    .oblubene-lekcie{
+    background-color: #131514;
+        border-radius: 10px;
+        width: 90%;
+        justify-self: center;
+        padding: 1vw;
+    }
+
+    #rychly_test{
+        background-color: #131514;
+        border-radius: 10px;
+        width: 90%;
+        justify-self: center;
+        padding: 1vw;
+    }
+
+        .tlacidlo-rychly-test {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #d95620;
+            color: #E2E0DC;
+            text-decoration: none;
+            border-radius: 2px;
+            cursor: pointer;
+
+            transition: background-color 0.4s ease, color 0.4s ease;
+        }
+
+            .tlacidlo-rychly-test:hover {
+                background-color: #2727279f;
+                color: #d95620;
+                border-bottom: 1px solid #d95620;
+            }
+            
+
+
+
+
+            /* Otestuj sa */
+    .skryte{
+        display: none;
+        background-color: #131514;
+        border-radius: 10px;
+        width: 90%;
+        justify-self: center;
+        padding: 1vw;
+    }
+
+    .viditelne{
+        display: block;
+        background-color: #131514;
+        border-radius: 10px;
+        width: 90%;
+        justify-self: center;
+        padding: 1vw;
+    }
+
+
+            .kategoria-test{
+        background-color: #131514;
+        border-radius: 10px;
+        width: 90%;
+        justify-self: center;
+        padding: 1vw;
+        }
+
+
+                /* Lekcie */
+
+.kategoria{
+        background-color: #131514;
+        border-radius: 10px;
+        width: 90%;
+        justify-self: center;
+        padding: 1vw;
 }
 
-.viditelne{
-    display: block;
+
+.zoznam-lekcii a{
+               display: inline-block;
+            padding: 10px 20px;
+            background-color: #d95620;
+            color: #E2E0DC;
+            text-decoration: none;
+            border-radius: 2px;
+            cursor: pointer;
+
+            transition: background-color 0.4s ease, color 0.4s ease;
 }
 
-.tlacidlo-rychly-test {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: #D95720;
-    color: #E2E0DC;
-    text-decoration: none;
-    border-radius: 2px;
-    cursor: pointer;
+.zoznam-lekcii a:hover {
+                background-color: #2727279f;
+                color: #d95620;
+                border-bottom: 1px solid #d95620;
+            }
 
-    transition: background-color 0.4s ease, color 0.4s ease;
-}
 
-.tlacidlo-rychly-test:hover {
-    background-color: #E2E0DC;
-    color: #D95720;
-}
+
+
+
+/* Media Queries */
 
 @media screen and (max-width: 768px) {
     html {
@@ -185,7 +249,7 @@ justify-self: start;
 }
 
 .logo img{
-    width: 20vw;
+    width: 30vw;
     height: auto;
     margin-left: 2vw;
 }
