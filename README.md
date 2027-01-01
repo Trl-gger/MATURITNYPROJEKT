@@ -1,8 +1,5 @@
-FENRIR – stručný projektový brief
-Vzdelávacia multimediálna PWA o streetliftingu pre začiatočníkov a mierne pokročilých. Zameriava sa na weighted pull-ups, weighted dips, tréningové princípy a plánovanie tréningu.
-Minimálne 10 lekcií v 3 kategóriách, vyhľadávanie, filtrovanie, testy, ukladanie pokroku a obľúbených lekcií, export a vymazanie údajov, responzívnosť a offline režim.
+https://www.figma.com/design/4MNFUOWAkv3WbMOqBqCVfg/Wireframe-Maturitny-projekt?node-id=0-1&t=gXqmSqA82qQ8VeqR-1
 
-Vizuálny štýl: Dark Industrial – tmavý, industriálny dizajn s výraznou oranžovou a tmavou hnedou.
 #0e0d0c
 #131514
 #181818
